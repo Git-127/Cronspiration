@@ -5,7 +5,7 @@
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-YAML-2088FF?logo=github-actions&logoColor=white)](.github/workflows/daily-quote.yml)
 [![API](https://img.shields.io/badge/API-DummyJSON-ff69b4)](https://dummyjson.com/quotes/random)
 
-> "God Doesn'T Require Us To Succeed, He Only Requires That You Try." — Mother Teresa
+> "Champions Keep Playing Until They Get It Right." — Billie Jean King
 
 ---
 
