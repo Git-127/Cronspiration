@@ -5,7 +5,7 @@
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-YAML-2088FF?logo=github-actions&logoColor=white)](.github/workflows/daily-quote.yml)
 [![API](https://img.shields.io/badge/API-DummyJSON-ff69b4)](https://dummyjson.com/quotes/random)
 
-> "As long as you are pure of heart, you speak the truth." — Umar ibn Al-Khattāb (R.A)
+> "This being human is a guest house. Every morning a new arrival. Welcome and entertain them all!" — Rumi
 
 ---
 
