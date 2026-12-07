@@ -5,7 +5,7 @@
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-YAML-2088FF?logo=github-actions&logoColor=white)](.github/workflows/daily-quote.yml)
 [![API](https://img.shields.io/badge/API-DummyJSON-ff69b4)](https://dummyjson.com/quotes/random)
 
-> "The Only True Wisdom Is In Knowing You Know Nothing." — Socrates
+> "Indigestion Is Charged By God With Enforcing Morality On The Stomach." — Victor Hugo
 
 ---
 
