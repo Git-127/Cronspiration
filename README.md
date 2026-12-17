@@ -5,7 +5,7 @@
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-YAML-2088FF?logo=github-actions&logoColor=white)](.github/workflows/daily-quote.yml)
 [![API](https://img.shields.io/badge/API-DummyJSON-ff69b4)](https://dummyjson.com/quotes/random)
 
-> "Intelligence Is The Wife, Imagination Is The Mistress, Memory Is The Servant." — Victor Hugo
+> "You Are Not Only Responsible For What You Say, But Also For What You Do Not Say." — Martin Luther
 
 ---
 
