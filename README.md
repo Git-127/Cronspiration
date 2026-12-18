@@ -5,7 +5,7 @@
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-YAML-2088FF?logo=github-actions&logoColor=white)](.github/workflows/daily-quote.yml)
 [![API](https://img.shields.io/badge/API-DummyJSON-ff69b4)](https://dummyjson.com/quotes/random)
 
-> "Most Folks Are As Happy As They Make Up Their Minds To Be." — Abraham Lincoln
+> "When mother is happy, family is happy. When family is happy, nation is happy." — Abdul Kalam
 
 ---
 
