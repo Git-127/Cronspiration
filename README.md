@@ -5,7 +5,7 @@
 [![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-YAML-2088FF?logo=github-actions&logoColor=white)](.github/workflows/daily-quote.yml)
 [![API](https://img.shields.io/badge/API-DummyJSON-ff69b4)](https://dummyjson.com/quotes/random)
 
-> "Be dignified, honest and truthful." — Umar ibn Al-Khattāb (R.A)
+> "Let Us Not Be Too Particular; It Is Better To Have Old Secondhand Diamonds Than None At All." — Mark Twain
 
 ---
 
